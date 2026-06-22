@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>أحمد علي بوصالح | السيرة الذاتية الرقمية - Ahmed Ali Busaleh</title>
+    <title>أحمد علي عبد الله بوصالح | سيرة ذاتية رقمية</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts -->
@@ -55,10 +55,59 @@
             backdrop-filter: blur(16px);
             border: 1px solid rgba(255, 255, 255, 0.06);
         }
+
+        /* تنسيقات خاصة ومحسنة جداً للطباعة والتصدير لـ PDF */
         @media print {
-            body { background: white !important; color: black !important; }
-            .no-print { display: none !important; }
-            .glass-card { background: transparent !important; border: 1px solid #ddd !important; color: black !important; box-shadow: none !important; }
+            @page {
+                size: A4;
+                margin: 1.5cm;
+            }
+            body { 
+                background: white !important; 
+                color: #111827 !important; 
+            }
+            .no-print { 
+                display: none !important; 
+            }
+            .print-full-width {
+                width: 100% !important;
+                max-width: 100% !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .glass-card { 
+                background: transparent !important; 
+                border: none !important;
+                border-bottom: 1px solid #e5e7eb !important; 
+                color: #111827 !important; 
+                box-shadow: none !important;
+                backdrop-filter: none !important;
+                padding: 12px 0 !important;
+                border-radius: 0 !important;
+            }
+            .tab-content {
+                display: block !important;
+                opacity: 1 !important;
+                visibility: visible !important;
+            }
+            h1, h2, h3, h4 {
+                color: #034a6e !important;
+                page-break-after: avoid;
+            }
+            a {
+                color: #111827 !important;
+                text-decoration: none !important;
+            }
+            .progress-bar {
+                background: #e5e7eb !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .progress-fill {
+                background: #0284c7 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
         }
     </style>
 </head>
@@ -85,7 +134,7 @@
                         <span class="lang-ar">English</span>
                         <span class="lang-en">العربية</span>
                     </button>
-                    <button onclick="window.print()" class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-brand-600 hover:bg-brand-500 transition text-white text-xs sm:text-sm font-bold shadow-lg shadow-brand-600/20">
+                    <button onclick="window.print()" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-brand-600 hover:bg-brand-500 transition text-white text-xs sm:text-sm font-bold shadow-lg shadow-brand-600/20">
                         <i class="fa-solid fa-print"></i>
                         <span class="lang-ar">طباعة وحفظ السيرة</span>
                         <span class="lang-en">Print CV</span>
@@ -96,370 +145,194 @@
     </nav>
 
     <!-- واجهة الترحيب العلوية (Hero Section) -->
-    <header class="relative pt-32 pb-16 overflow-hidden bg-[radial-gradient(circle_at_top_left,_var(--tw-gradient-stops))] from-brand-900/30 via-transparent to-transparent">
+    <header class="relative pt-32 pb-8 overflow-hidden bg-[radial-gradient(circle_at_top_left,_var(--tw-gradient-stops))] from-brand-900/30 via-transparent to-transparent print-full-width">
         <div class="max-w-5xl mx-auto px-4 text-center relative z-10">
-            <div class="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-tr from-brand-600 to-accent-500 p-0.5 mb-6 shadow-xl shadow-brand-500/5">
-                <div class="w-full h-full rounded-2xl bg-[#070a13] flex items-center justify-center">
-                    <i class="fa-solid fa-network-wired text-2xl text-brand-500"></i>
-                </div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-2 text-white">
+                <span class="lang-ar">أحمد علي عبد الله بوصالح</span>
+                <span class="lang-en">AHMED ALI BUSALEH</span>
+            </h1>
+            <p class="text-sm sm:text-base font-bold text-brand-500 tracking-widest uppercase mb-4">
+                <span class="lang-ar">مهندس شبكات حاسب</span>
+                <span class="lang-en">Computer Networks Engineer</span>
+            </p>
+            
+            <!-- معلومات الاتصال الموثقة بالكامل -->
+            <div class="flex flex-wrap justify-center gap-3 text-xs sm:text-sm text-gray-300 mb-6 font-mono">
+                <span class="flex items-center gap-1.5 bg-white/5 px-3 py-1.5 rounded-xl border border-white/10"><i class="fa-solid fa-location-dot text-brand-500"></i> <span class="lang-ar">الخبر، المملكة العربية السعودية</span><span class="lang-en">Al Khobar, Saudi Arabia</span></span>
+                <a href="tel:+966562723118" class="flex items-center gap-1.5 bg-white/5 px-3 py-1.5 rounded-xl border border-white/10 hover:bg-white/10 transition"><i class="fa-solid fa-phone text-accent-500"></i> (+966) 562723118</a>
+                <a href="mailto:ahm898adb@outlook.com" class="flex items-center gap-1.5 bg-white/5 px-3 py-1.5 rounded-xl border border-white/10 hover:bg-white/10 transition"><i class="fa-solid fa-envelope text-purple-500"></i> ahm898adb@outlook.com</a>
+                <a href="https://linkedin.com/in/ahmed-busaleh" target="_blank" class="flex items-center gap-1.5 bg-white/5 px-3 py-1.5 rounded-xl border border-white/10 hover:bg-white/10 transition"><i class="fa-brands fa-linkedin text-blue-500"></i> linkedin.com/in/ahmed-busaleh</a>
+                <a href="https://github.com/Ahm898adb" target="_blank" class="flex items-center gap-1.5 bg-white/5 px-3 py-1.5 rounded-xl border border-white/10 hover:bg-white/10 transition"><i class="fa-brands fa-github text-white"></i> github.com/Ahm898adb</a>
             </div>
 
-            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-3">
-                <span class="lang-ar">أحمد علي بوصالح</span>
-                <span class="lang-en">Ahmed Ali Busaleh</span>
-            </h1>
-            <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-8">
-                <span class="lang-ar">مهندس شبكات صاعد ومطور أنظمة موجهة بذكاء الحافة والاتصال اللامركزي. متدرب تعاوني في منظومة سالم بالحمر القابضة.</span>
-                <span class="lang-en">Network Engineer & Systems Developer specializing in Edge AI and decentralized routing. Current CO-OP Intern at Salem Balhamer Holding.</span>
-            </p>
+            <!-- ملخص السيرة الذاتية (SUMMARY) -->
+            <div class="glass-card p-4 rounded-xl text-right max-w-4xl mx-auto mb-6 border-r-4 border-r-brand-500">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-brand-500 mb-1"><span class="lang-ar">ملخص السيرة الذاتية</span><span class="lang-en">SUMMARY</span></h3>
+                <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
+                    <span class="lang-ar">طالب هندسة شبكات حاسب متميز ومتحمس، متمكن من بروتوكولات التوجيه، أمن الشبكات، وإدارة خدمات الـ DNS. لديه خبرة عملية في تطوير أنظمة المرور الذكية المعتمدة على الذكاء الاصطناعي، وإدارة خوادم ويندوز ولينكس. متطلع للمساهمة بخبراته التقنية بداخل فريق عمل ديناميكي ومتطور.</span>
+                    <span class="lang-en">Motivated Computer Networks student skilled in routing protocols, network security, and DNS administration. Experienced in AI-driven traffic systems and Windows/Linux server management. Eager to contribute technical expertise to a dynamic team.</span>
+                </p>
+            </div>
 
-            <!-- لوحة المعلومات والخبرة الحالية السريعة (Stats Dashboard) -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto mb-10">
-                <!-- بطاقة التدريب الحالية -->
-                <div class="glass-card p-4 rounded-xl border-l-4 border-l-brand-500 text-right">
-                    <div class="text-xs text-brand-500 font-bold uppercase tracking-wider">
-                        <span class="lang-ar">التدريب التعاوني الحالي (CO-OP)</span>
-                        <span class="lang-en">Active CO-OP Internship</span>
-                    </div>
-                    <div class="text-base font-bold text-white mt-1">
-                        <span class="lang-ar">شركة نماء وإنجاز لتقنية المعلومات</span>
-                        <span class="lang-en">Nama & Injaz for IT</span>
-                    </div>
-                    <div class="text-xs text-gray-400">
-                        <span class="lang-ar">تحت جناح: شركة سالم بالحمر القابضة</span>
-                        <span class="lang-en">Subsidiary of Salem Balhamer Holding</span>
-                    </div>
-                </div>
-
-                <!-- بطاقة الجامعة -->
+            <!-- التعليم (EDUCATION) -->
+            <div class="grid grid-cols-1 gap-4 max-w-4xl mx-auto mb-6">
                 <div class="glass-card p-4 rounded-xl border-l-4 border-l-accent-500 text-right">
-                    <div class="text-xs text-accent-500 font-bold uppercase tracking-wider">
-                        <span class="lang-ar">المنشأة الأكاديمية</span>
-                        <span class="lang-en">Academic Institution</span>
-                    </div>
+                    <div class="text-xs text-accent-500 font-bold uppercase tracking-wider"><span class="lang-ar">التعليم الأكاديمي</span><span class="lang-en">EDUCATION</span></div>
                     <div class="text-base font-bold text-white mt-1">
-                        <span class="lang-ar">جامعة الملك فيصل (KFU)</span>
-                        <span class="lang-en">King Faisal University</span>
+                        <span class="lang-ar">جامعة الملك فيصل | بكالوريوس علوم الحاسب (شبكات الحاسب)</span>
+                        <span class="lang-en">King Faisal University | Bachelor of Computer Science (Computer Networks)</span>
                     </div>
-                    <div class="text-xs text-gray-400">
-                        <span class="lang-ar">كلية علوم الحاسب وتقنية المعلومات</span>
-                        <span class="lang-en">Computer Networks Track</span>
-                    </div>
-                </div>
-
-                <!-- بطاقة الحالة والمشاريع -->
-                <div class="glass-card p-4 rounded-xl border-l-4 border-l-purple-500 text-right">
-                    <div class="text-xs text-purple-500 font-bold uppercase tracking-wider">
-                        <span class="lang-ar">مشاريع هندسية مفتاحية</span>
-                        <span class="lang-en">Core Project Engineering</span>
-                    </div>
-                    <div class="text-base font-bold text-white mt-1">
-                        <span class="lang-ar">Edge AI & P2P Mesh</span>
-                        <span class="lang-en">Edge AI & P2P Mesh</span>
-                    </div>
-                    <div class="text-xs text-gray-400">
-                        <span class="lang-ar">أنظمة سيادية ومحاكاة بروتوكولات</span>
-                        <span class="lang-en">ONNX, YOLO & Socket Sync</span>
+                    <div class="flex justify-between items-center text-xs text-gray-400 mt-1 font-mono">
+                        <div><span class="lang-ar">المعدل التراكمي:</span><span class="lang-en">GPA:</span> 3.4 / 5</div>
+                        <div><span class="lang-ar">التخرج المتوقع: 2026م</span><span class="lang-en">Expected Graduation: 2026</span></div>
                     </div>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- السيرة الذاتية وعلامات التبويب التفاعلية -->
-    <main id="interactive-cv" class="max-w-5xl mx-auto px-4 pb-24">
+    <!-- الأقسام وعلامات التبويب التفاعلية -->
+    <main class="max-w-5xl mx-auto px-4 pb-12 print-full-width">
         
-        <!-- أزرار التبويب السريعة والسهلة جداً للمستخدم (Quick Tabs) -->
+        <!-- الأزرار السريعة للتنقل داخل السيرة (تختفي تلقائياً عند الطباعة) -->
         <div class="flex space-x-2 space-x-reverse justify-center border-b border-white/10 pb-4 mb-8 overflow-x-auto no-print">
-            <button onclick="switchTab('experience')" id="tab-experience" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-2 border-b-2 border-brand-500 text-brand-500 bg-brand-500/5">
-                <i class="fa-solid fa-briefcase"></i>
-                <span class="lang-ar">الخبرة والتدريب</span>
-                <span class="lang-en">Experience</span>
-            </button>
-            <button onclick="switchTab('education')" id="tab-education" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-2 text-gray-400 hover:text-white border-b-2 border-transparent">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <span class="lang-ar">التعليم والجامعة</span>
-                <span class="lang-en">Education</span>
+            <button onclick="switchTab('skills')" id="tab-skills" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-2 border-b-2 border-brand-500 text-brand-500 bg-brand-500/5">
+                <i class="fa-solid fa-bolt"></i>
+                <span class="lang-ar">المهارات التقنية</span>
+                <span class="lang-en">TECHNICAL SKILLS</span>
             </button>
             <button onclick="switchTab('projects')" id="tab-projects" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-2 text-gray-400 hover:text-white border-b-2 border-transparent">
                 <i class="fa-solid fa-folder-open"></i>
-                <span class="lang-ar">المشاريع الهندسيّة</span>
-                <span class="lang-en">Projects</span>
+                <span class="lang-ar">المشاريع التقنية</span>
+                <span class="lang-en">TECHNICAL PROJECTS</span>
             </button>
-            <button onclick="switchTab('skills')" id="tab-skills" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-2 text-gray-400 hover:text-white border-b-2 border-transparent">
-                <i class="fa-solid fa-bolt"></i>
-                <span class="lang-ar">المهارات الشاملة</span>
-                <span class="lang-en">Skills</span>
+            <button onclick="switchTab('experience')" id="tab-experience" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-2 text-gray-400 hover:text-white border-b-2 border-transparent">
+                <i class="fa-solid fa-hands-helping"></i>
+                <span class="lang-ar">الخبرات والتطوع</span>
+                <span class="lang-en">EXPERIENCE & VOLUNTEERING</span>
+            </button>
+            <button onclick="switchTab('certs')" id="tab-certs" class="tab-btn px-4 py-2 rounded-xl text-sm font-bold transition flex items-center gap-2 text-gray-400 hover:text-white border-b-2 border-transparent">
+                <i class="fa-solid fa-certificate"></i>
+                <span class="lang-ar">الشهادات</span>
+                <span class="lang-en">CERTIFICATIONS</span>
             </button>
         </div>
 
-        <!-- التبويب 1: التدريب والخبرة المهنية المحدثة بالكامل -->
-        <div id="content-experience" class="tab-content block space-y-6">
-            <div class="glass-card p-6 md:p-8 rounded-2xl border border-white/5 space-y-6">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-white/5 pb-4 gap-2">
-                    <div class="flex items-center gap-3">
-                        <div class="p-2 bg-brand-500/10 text-brand-500 rounded-lg text-xl"><i class="fa-solid fa-building-shield"></i></div>
-                        <div>
-                            <h2 class="text-xl sm:text-2xl font-bold text-white">
-                                <span class="lang-ar">شركة نماء وإنجاز لتقنية المعلومات (Nama & Injaz)</span>
-                                <span class="lang-en">Nama & Injaz for Information Technology</span>
-                            </h2>
-                            <p class="text-sm text-gray-400">
-                                <span class="lang-ar">تحت مِظلة <strong>شركة سالم بالحمر القابضة</strong> | الدمام، المنطقة الشرقية</span>
-                                <span class="lang-en">Subsidiary of <strong>Salem Balhamer Holding</strong> | Dammam, Eastern Province</span>
-                            </p>
-                        </div>
-                    </div>
-                    <span class="text-xs sm:text-sm bg-brand-500/10 text-brand-500 px-3 py-1 rounded-full font-bold self-start sm:self-center border border-brand-500/20">2026 - الحالي</span>
+        <!-- قسم المهارات التقنية (TECHNICAL SKILLS) -->
+        <div id="content-skills" class="tab-content block space-y-4">
+            <h2 class="text-lg font-bold text-white hidden print:block border-b border-gray-300 pb-1 mb-2"><span class="lang-ar">المهارات التقنية</span><span class="lang-en">TECHNICAL SKILLS</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="glass-card p-4 rounded-xl space-y-2">
+                    <h3 class="font-bold text-white text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-network-wired text-brand-500"></i> <span class="lang-ar">الشبكات والأمن</span><span class="lang-en">Networking & Security</span>
+                    </h3>
+                    <p class="text-xs text-gray-400 font-mono">TCP/IP, Routing & Switching, Network Troubleshooting, IPsec, HTTPS.</p>
                 </div>
-
-                <!-- نبذة عن جهة التدريب -->
-                <div class="bg-white/5 p-4 rounded-xl border border-white/5 space-y-2">
-                    <h4 class="text-xs font-bold text-brand-500 uppercase tracking-wider">
-                        <span class="lang-ar">حول الشّركة وبيئة التدريب:</span>
-                        <span class="lang-en">About the Company & Ecosystem:</span>
-                    </h4>
-                    <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
-                        <span class="lang-ar">تُعد شركة نماء وإنجاز لتقنية المعلومات الذراع التقني والسيبراني لمجموعة سالم بالحمر القابضة (واحدة من كبرى المجموعات الرائدة في الخليج). تختص الشركة ببناء وتأمين البنية التحتية للاتصالات والشبكات، أنظمة المراقبة الذكية، الأمن السيبراني وحلول المنازل وغرف الاجتماعات الذكية. حاصلة على شهادة <strong>CCC Aramco</strong> المعتمدة لمطابقة معايير أرامكو السعودية للأمن السيبراني، وتقود مشروعات التحول الرقمي الشامل لربط شبكات ومصانع المجموعة بكفاءة وأمان عاليين.</span>
-                        <span class="lang-en">Nama & Injaz is the specialized IT and Cybersecurity arm of Salem Balhamer Holding group. The firm designs enterprise networking infrastructures, intelligent monitoring setups, corporate multimedia systems, and advanced defense protocols. It proudly holds the <strong>CCC Aramco Cyber Security compliance certification</strong>, driving massive digital transformation initiatives and secure network consolidation across the entire holding group’s factories and entities.</span>
-                    </p>
+                <div class="glass-card p-4 rounded-xl space-y-2">
+                    <h3 class="font-bold text-white text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-server text-accent-500"></i> <span class="lang-ar">الأنظمة والسحابية</span><span class="lang-en">Systems & Cloud</span>
+                    </h3>
+                    <p class="text-xs text-gray-400 font-mono">Windows Server (DNS, DHCP, OU), Linux, Oracle Cloud Deployment.</p>
                 </div>
-
-                <!-- المهام والمسؤوليات التفاعلية المفصلة -->
-                <div class="space-y-3">
-                    <h4 class="text-sm font-bold text-white">
-                        <span class="lang-ar">المهام والممارسات العملية خلال التدريب التعاوني (CO-OP Tasks):</span>
-                        <span class="lang-en">Practical Co-Op Engineering Responsibilities:</span>
-                    </h4>
-                    <ul class="space-y-2 text-sm text-gray-300 list-none pr-0">
-                        <li class="flex items-start gap-2">
-                            <i class="fa-solid fa-check-circle text-accent-500 mt-1 flex-shrink-0"></i>
-                            <span>
-                                <span class="lang-ar">المشاركة الميدانية في دعم وتكوين البنية التحتية لشبكات الاتصالات والأجهزة الطرفية لشركات ومصانع المجموعة.</span>
-                                <span class="lang-en">Assisting in the deployment and core configuration of enterprise network architectures and endpoints for holding group facilities.</span>
-                            </span>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <i class="fa-solid fa-check-circle text-accent-500 mt-1 flex-shrink-0"></i>
-                            <span>
-                                <span class="lang-ar">دراسة ومراقبة تطبيق معايير الأمن السيبراني الصارمة المتوافقة مع متطلبات أرامكو السعودية للموردين (CCC).</span>
-                                <span class="lang-en">Observing and auditing cyber defense implementations tailored to satisfy Saudi Aramco vendor compliance requirements (CCC).</span>
-                            </span>
-                        </li>
-                        <li class="flex items-start gap-2">
-                            <i class="fa-solid fa-check-circle text-accent-500 mt-1 flex-shrink-0"></i>
-                            <span>
-                                <span class="lang-ar">استكشاف أخطاء الشبكات (Network Troubleshooting) والمساهمة في تهيئة جدران الحماية (Firewalls) وإعدادات VoIP.</span>
-                                <span class="lang-en">Participating in network troubleshooting routines, firewall profiling, and active enterprise VoIP routing structures.</span>
-                            </span>
-                        </li>
-                    </ul>
+                <div class="glass-card p-4 rounded-xl space-y-2">
+                    <h3 class="font-bold text-white text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-code text-purple-500"></i> <span class="lang-ar">البرمجة والذكاء الاصطناعي</span><span class="lang-en">Programming & AI</span>
+                    </h3>
+                    <p class="text-xs text-gray-400 font-mono">Python (YOLOv8, PaddleOCR), C#, JavaScript, PHP, HTML/CSS.</p>
+                </div>
+                <div class="glass-card p-4 rounded-xl space-y-2 md:col-span-3">
+                    <h3 class="font-bold text-white text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-user-check text-yellow-500"></i> <span class="lang-ar">المهارات الشخصية</span><span class="lang-en">Soft Skills</span>
+                    </h3>
+                    <p class="text-xs text-gray-400"><span class="lang-ar">قيادة فرق العمل، التواصل الفعال، تقديم العروض والشروحات التقنية.</span><span class="lang-en">Team Leadership, Effective Communication, Technical Presentation.</span></p>
                 </div>
             </div>
         </div>
 
-        <!-- التبويب 2: التعليم وجامعة الملك فيصل بالتفصيل -->
-        <div id="content-education" class="tab-content hidden space-y-6">
-            <div class="glass-card p-6 md:p-8 rounded-2xl border border-white/5 space-y-6">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-white/5 pb-4 gap-2">
-                    <div class="flex items-center gap-3">
-                        <div class="p-2 bg-accent-500/10 text-accent-500 rounded-lg text-xl"><i class="fa-solid fa-university"></i></div>
-                        <div>
-                            <h2 class="text-xl sm:text-2xl font-bold text-white">
-                                <span class="lang-ar">جامعة الملك فيصل (KFU)</span>
-                                <span class="lang-en">King Faisal University</span>
-                            </h2>
-                            <p class="text-sm text-gray-400">
-                                <span class="lang-ar">كلية علوم الحاسب وتقنية المعلومات | الهفوف، الأحساء</span>
-                                <span class="lang-en">College of Computer Science & Information Technology | Al-Ahsa</span>
-                            </p>
-                        </div>
-                    </div>
-                    <span class="text-xs sm:text-sm bg-accent-500/10 text-accent-500 px-3 py-1 rounded-full font-bold self-start sm:self-center border border-accent-500/20">2022 - 2026 (متوقع)</span>
+        <!-- قسم المشاريع التقنية (TECHNICAL PROJECTS) -->
+        <div id="content-projects" class="tab-content hidden space-y-4 print:mt-6">
+            <h2 class="text-lg font-bold text-white hidden print:block border-b border-gray-300 pb-1 mb-2"><span class="lang-ar">المشاريع التقنية</span><span class="lang-en">TECHNICAL PROJECTS</span></h2>
+            
+            <div class="glass-card p-4 rounded-xl space-y-1.5">
+                <div class="flex justify-between items-start">
+                    <h3 class="text-base font-bold text-white">Edge Traffic Violation Detection <span class="text-xs text-brand-500 font-normal">(Graduation Project)</span></h3>
                 </div>
+                <ul class="list-disc list-inside text-xs text-gray-300 space-y-1">
+                    <li><span class="lang-ar">تطوير نظام ذكي في الوقت الفعلي يعتمد على خوارزميات (YOLOv8 + PaddleOCR) للتعرف التلقائي على لوحات المركبات وحساب السرعة.</span><span class="lang-en">Developed a real-time AI system (YOLOv8 + PaddleOCR) for ANPR and speed calculation.</span></li>
+                    <li><span class="lang-ar">بناء تطبيق ويب مخصص لإدارة سجلات المخالفات المرورية وتأمين الاتصالات بالكامل باستخدام مفاتيح الواجهة وبروتوكول IPsec.</span><span class="lang-en">Built a web app for violation records and secured communications with API keys and IPsec.</span></li>
+                </ul>
+            </div>
 
-                <div class="bg-white/5 p-4 rounded-xl border border-white/5 space-y-2">
-                    <h4 class="text-xs font-bold text-accent-500 uppercase tracking-wider">
-                        <span class="lang-ar">المسار الأكاديمي التخصصي:</span>
-                        <span class="lang-en">Specialized Degree Concentration:</span>
-                    </h4>
-                    <p class="text-sm text-gray-200">
-                        <span class="lang-ar"><strong>بكالوريوس علوم الحاسب - مسار شبكات الحاسب (Computer Networks Track):</strong> برنامج أكاديمي صارم وحاصل على الاعتمادات الأكاديمية الوطنية والدولية، يركز على تزويد الطالب بكفاءة التصميم الرياضي والبرمجي لشبكات البيانات اللاسلكية والموسعة، وإدارة السيرفرات وتحليل بروتوكولات حزم البيانات.</span>
-                        <span class="lang-en"><strong>Bachelor of Computer Science - Computer Networks Track:</strong> An intensive program designed to cultivate engineering capabilities in routing topologies, continuous packet inspections, operating system mechanics, and secure distributed communication frameworks.</span>
-                    </p>
-                </div>
+            <div class="glass-card p-4 rounded-xl space-y-1.5">
+                <h3 class="text-base font-bold text-white">Network Administration & Security Implementation</h3>
+                <ul class="list-disc list-inside text-xs text-gray-300 space-y-1">
+                    <li><span class="lang-ar">إعداد وتكوين خدمات خوادم نظام Windows Server بما في ذلك الـ (DHCP, DNS) وإدارة المجموعات والوحدات التنظيمية (OU).</span><span class="lang-en">Configured Windows Server services (DHCP, DNS) and managed Organizational Units.</span></li>
+                    <li><span class="lang-ar">تنفيذ نظام تنبيهات فوري لعمليات الدخول غير المصرح بها على بيئات Linux لضمان أعلى مستويات المراقبة الأمنية للشبكة.</span><span class="lang-en">Implemented unauthorized access alerts on Linux to ensure optimal network monitoring.</span></li>
+                </ul>
+            </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
-                    <div class="border border-white/5 p-3 rounded-xl bg-black/20">
-                        <span class="text-accent-500 font-bold block mb-1">✓ المقررات الأساسية المكتملة:</span>
-                        <p class="text-gray-400">توجيه وتبديل الشبكات المتقدم، أمن الشبكات والمعلومات، أنظمة التشغيل الموزعة، برمجة المقابس (Sockets)، إدارة وتأمين بنية Linux سيرفر.</p>
-                    </div>
-                    <div class="border border-white/5 p-3 rounded-xl bg-black/20">
-                        <span class="text-brand-500 font-bold block mb-1">✓ النشاط المعرضي بالجامعة:</span>
-                        <p class="text-gray-400">قائد فريق العارضين والمقدمين لمنظومة المنازل الذكية في معرض "نبيه" للسلامة المقام برعاية وإشراف مباشر من أعضاء هيئة التدريس بالجامعة.</p>
-                    </div>
-                </div>
+            <div class="glass-card p-4 rounded-xl space-y-1.5">
+                <h3 class="text-base font-bold text-white">E-commerce Website Development</h3>
+                <ul class="list-disc list-inside text-xs text-gray-300 space-y-1">
+                    <li><span class="lang-ar">تصميم وتطوير موقع تجارة إلكترونية متكامل (Full-Stack) باستخدام لغات البرمجة PHP و JavaScript مع بناء وإدارة قواعد البيانات لضمان معالجة دقيقة.</span><span class="lang-en">Designed a full-stack e-commerce site using PHP and JavaScript with database management.</span></li>
+                </ul>
             </div>
         </div>
 
-        <!-- التبويب 3: المشاريع التفاعلية القابلة للتوسيع بنقرة واحدة -->
-        <div id="content-projects" class="tab-content hidden space-y-4">
-            <!-- مشروع 1 -->
-            <div class="glass-card rounded-2xl border border-white/5 overflow-hidden transition-all duration-300">
-                <button onclick="toggleProject('p1')" class="w-full p-5 text-right flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 hover:bg-white/5 transition-all">
-                    <div>
-                        <span class="text-xs font-bold text-brand-500 uppercase tracking-widest">Graduation Project</span>
-                        <h3 class="text-lg font-bold text-white mt-0.5">Edge Traffic Violation Detection System</h3>
-                    </div>
-                    <div class="flex items-center gap-2 self-end sm:self-center">
-                        <span class="text-xs bg-brand-500/10 text-brand-500 border border-brand-500/20 px-2 py-0.5 rounded">YOLOv12 & v8</span>
-                        <i id="arrow-p1" class="fa-solid fa-chevron-down text-gray-500 transition-transform"></i>
-                    </div>
-                </button>
-                <div id="box-p1" class="hidden p-6 bg-black/40 border-t border-white/5 text-sm space-y-3">
-                    <p class="text-gray-300 leading-relaxed">
-                        <span class="lang-ar">تصميم ونشر نظام ذكي مؤتمت لرصد المخالفات المرورية (حزام الأمان، الجوال) واستخراج لوحات السيارات عبر الذكاء الاصطناعي على الحافة. تم تهيئة النماذج لتعمل بالكامل محلياً على متحكم <strong>Raspberry Pi 5</strong> لضمان الأمان الفائق للبيانات وتقليل الاعتماد على النطاق الترددي للشبكة الخارجية.</span>
-                        <span class="lang-en">An optimized computer vision ecosystem deployed directly on a <strong>Raspberry Pi 5</strong> single-board device. Operates local inference routines to catch real-time vehicle cabin violations while extracting license plates via character recognition algorithms.</span>
-                    </p>
-                    <p class="text-xs text-gray-400"><strong class="text-brand-500">التقنيات:</strong> YOLOv12, YOLOv8, ONNX Runtime, PaddleOCR, Python Core, Systemd Automation.</p>
+        <!-- قسم الخبرات والتطوع (EXPERIENCE & VOLUNTEERING) -->
+        <div id="content-experience" class="tab-content hidden space-y-4 print:mt-6">
+            <h2 class="text-lg font-bold text-white hidden print:block border-b border-gray-300 pb-1 mb-2"><span class="lang-ar">الخبرة والعمل التطوعي</span><span class="lang-en">EXPERIENCE & VOLUNTEERING</span></h2>
+            
+            <div class="glass-card p-4 rounded-xl space-y-1.5">
+                <div class="flex justify-between items-center">
+                    <h3 class="text-base font-bold text-white"><span class="lang-ar">قائد فريق ومقدم شروحات | معرض نبيه</span><span class="lang-en">Team Leader (Presenter) | Nabih Exhibition, KFU</span></h3>
                 </div>
+                <p class="text-xs text-gray-300">
+                    <span class="lang-ar">قيادة وإدارة فريق تقني لعرض وتوضيح حلول البنى التحتية وأمن المنازل الذكية؛ والتنسيق المستمر والتواصل مع المشرفين الأكاديميين بالجامعة.</span>
+                    <span class="lang-en">Led a team to showcase smart home security solutions; coordinated with university supervisors.</span>
+                </p>
             </div>
 
-            <!-- مشروع 2 -->
-            <div class="glass-card rounded-2xl border border-white/5 overflow-hidden transition-all duration-300">
-                <button onclick="toggleProject('p2')" class="w-full p-5 text-right flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 hover:bg-white/5 transition-all">
-                    <div>
-                        <span class="text-xs font-bold text-accent-500 uppercase tracking-widest">Decentralized Systems</span>
-                        <h3 class="text-lg font-bold text-white mt-0.5">Decentralized P2P File-Sharing Mesh</h3>
-                    </div>
-                    <div class="flex items-center gap-2 self-end sm:self-center">
-                        <span class="text-xs bg-accent-500/10 text-accent-500 border border-accent-500/20 px-2 py-0.5 rounded">Socket API</span>
-                        <i id="arrow-p2" class="fa-solid fa-chevron-down text-gray-500 transition-transform"></i>
-                    </div>
-                </button>
-                <div id="box-p2" class="hidden p-6 bg-black/40 border-t border-white/5 text-sm space-y-3">
-                    <p class="text-gray-300 leading-relaxed">
-                        <span class="lang-ar">بناء شبكة مشبكية (Mesh Network) عابرة لأنظمة التشغيل وموزعة بالكامل تعتمد على معمارية الند للند (Peer-to-Peer). يتضمن بروتوكول الاتصال آليات فحص ذاتي وتلقائي لسلامة وصحة الكتل الثنائية للملفات المنقولة لضمان عدم تلف البيانات أثناء النقل اللامركزي.</span>
-                        <span class="lang-en">Architected a zero-server decentralized peer-to-peer file routing matrix. Leveraged thread pools and raw TCP/IP sockets to achieve fully cross-platform data syncing embedded with binary checksum self-healing verifications.</span>
-                    </p>
-                    <p class="text-xs text-gray-400"><strong class="text-accent-500">التقنيات:</strong> Socket Programming, Python Multi-threading, Dynamic Binary Integrity Checks, Cryptographic Hashes.</p>
+            <div class="glass-card p-4 rounded-xl space-y-1.5">
+                <div class="flex justify-between items-center font-mono text-xs text-brand-500">
+                    <h3 class="text-base font-bold text-white"><span class="lang-ar">عضو متطوع | نادي PTI</span><span class="lang-en">Volunteer Member | PTI Club</span></h3>
+                    <span>2024 - 2025</span>
                 </div>
-            </div>
-
-            <!-- مشروع 3 -->
-            <div class="glass-card rounded-2xl border border-white/5 overflow-hidden transition-all duration-300">
-                <button onclick="toggleProject('p3')" class="w-full p-5 text-right flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 hover:bg-white/5 transition-all">
-                    <div>
-                        <span class="text-xs font-bold text-purple-500 uppercase tracking-widest">IoT Exhibition Lead</span>
-                        <h3 class="text-lg font-bold text-white mt-0.5">"Nabih" Smart Home Framework</h3>
-                    </div>
-                    <div class="flex items-center gap-2 self-end sm:self-center">
-                        <span class="text-xs bg-purple-500/10 text-purple-500 border border-purple-500/20 px-2 py-0.5 rounded">Exhibition Lead</span>
-                        <i id="arrow-p3" class="fa-solid fa-chevron-down text-gray-500 transition-transform"></i>
-                    </div>
-                </button>
-                <div id="box-p3" class="hidden p-6 bg-black/40 border-t border-white/5 text-sm space-y-3">
-                    <p class="text-gray-300 leading-relaxed">
-                        <span class="lang-ar">قيادة فريق متكامل لتطوير وعرض منظومة حماية ذكية تعتمد على بروتوكولات إنترنت الأشياء لمنع واكتشاف الحرائق والتسريبات في معرض جامعة الملك فيصل للسلامة "نبيه"، مع إلقاء العرض التقديمي التقني الشامل أمام لجان التحكيم والزوار.</span>
-                        <span class="lang-en">Headed the engineering presentation layout for an integrated IoT fire and hazard containment framework at KFU's "Nabih" event. Built and pitched custom micro-controller relay routines and warning sensor triggers.</span>
-                    </p>
-                    <p class="text-xs text-gray-400"><strong class="text-purple-500">المهارات:</strong> IoT Protocols, MQTT, Project Pitching, Public Presentation, Team Leadership.</p>
-                </div>
+                <p class="text-xs text-gray-300">
+                    <span class="lang-ar">تقديم شروحات ودروس تقوية في مادة "رياضيات الشبكات" للزملاء والطلاب، والمساعدة الفعالة في تنظيم الخدمات اللوجستية وإدارة الفعاليات المختلفة داخل النادي.</span>
+                    <span class="lang-en">Taught "Network Math" to peers and assisted in event management and logistics.</span>
+                </p>
             </div>
         </div>
 
-        <!-- التبويب 4: مهارات تقنية مصممة ومقاسة بمؤشرات بصرية هادفة -->
-        <div id="content-skills" class="tab-content hidden space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- قسم الشهادات (CERTIFICATIONS) -->
+        <div id="content-certs" class="tab-content hidden space-y-4 print:mt-6">
+            <h2 class="text-lg font-bold text-white hidden print:block border-b border-gray-300 pb-1 mb-2"><span class="lang-ar">الشهادات والعضويات</span><span class="lang-en">CERTIFICATIONS</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                 
-                <div class="glass-card p-5 rounded-2xl border border-white/5 space-y-3">
-                    <h3 class="font-bold text-white flex items-center gap-2 text-base">
-                        <i class="fa-solid fa-network-wired text-brand-500"></i> Routing & Core Infrastructure
-                    </h3>
-                    <div class="space-y-2 text-xs sm:text-sm">
-                        <div>
-                            <div class="flex justify-between text-gray-400 mb-0.5"><span>OSPF, BGP, RIP Protocols configuration</span><span class="text-brand-500 font-bold">95%</span></div>
-                            <div class="w-full h-1.5 bg-white/10 rounded-full"><div class="h-full bg-brand-500" style="width: 95%"></div></div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between text-gray-400 mb-0.5"><span>IPsec VPN, HTTPS Security & Tunnels</span><span class="text-brand-500 font-bold">90%</span></div>
-                            <div class="w-full h-1.5 bg-white/10 rounded-full"><div class="h-full bg-brand-500" style="width: 90%"></div></div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between text-gray-400 mb-0.5"><span>Cisco Packet Tracer, GNS3 Network Simulation</span><span class="text-brand-500 font-bold">90%</span></div>
-                            <div class="w-full h-1.5 bg-white/10 rounded-full"><div class="h-full bg-brand-500" style="width: 90%"></div></div>
-                        </div>
-                    </div>
+                <div class="glass-card p-4 rounded-xl flex flex-col justify-between">
+                    <h4 class="font-bold text-white text-xs sm:text-sm">Unity & C# Programming Professional</h4>
+                    <p class="text-xs text-gray-400 mt-1"><span class="lang-ar">الأكاديمية السعودية الرقمية (SDA).</span><span class="lang-en">Saudi Digital Academy (SDA).</span></p>
                 </div>
 
-                <div class="glass-card p-5 rounded-2xl border border-white/5 space-y-3">
-                    <h3 class="font-bold text-white flex items-center gap-2 text-base">
-                        <i class="fa-solid fa-code text-accent-500"></i> Software Engineering & AI Dev
-                    </h3>
-                    <div class="space-y-2 text-xs sm:text-sm">
-                        <div>
-                            <div class="flex justify-between text-gray-400 mb-0.5"><span>Python Core & Socket API Development</span><span class="text-accent-500 font-bold">90%</span></div>
-                            <div class="w-full h-1.5 bg-white/10 rounded-full"><div class="h-full bg-accent-500" style="width: 90%"></div></div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between text-gray-400 mb-0.5"><span>Edge Vision Models (YOLOv12/v8, ONNX Optimization)</span><span class="text-accent-500 font-bold">85%</span></div>
-                            <div class="w-full h-1.5 bg-white/10 rounded-full"><div class="h-full bg-accent-500" style="width: 85%"></div></div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between text-gray-400 mb-0.5"><span>Linux Admin (Ubuntu/Debian Server setups)</span><span class="text-accent-500 font-bold">85%</span></div>
-                            <div class="w-full h-1.5 bg-white/10 rounded-full"><div class="h-full bg-accent-500" style="width: 85%"></div></div>
-                        </div>
-                    </div>
+                <div class="glass-card p-4 rounded-xl flex flex-col justify-between">
+                    <h4 class="font-bold text-white text-xs sm:text-sm">Smart Home Security Solutions Presenter</h4>
+                    <p class="text-xs text-gray-400 mt-1"><span class="lang-ar">جامعة الملك فيصل.</span><span class="lang-en">King Faisal University.</span></p>
                 </div>
 
-            </div>
-
-            <!-- لوحة الهوايات ونمط الحياة المدمجة بذكاء -->
-            <div class="glass-card p-6 rounded-2xl border border-white/5">
-                <h3 class="font-bold text-white mb-4 text-base flex items-center gap-2">
-                    <i class="fa-solid fa-cube text-purple-500"></i> 
-                    <span class="lang-ar">أسلوب الحياة والاهتمامات غير التقنية (Lifestyle)</span>
-                    <span class="lang-en">Lifestyle & Personal Pursuits</span>
-                </h3>
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs sm:text-sm">
-                    <div class="bg-white/5 p-3 rounded-xl border border-white/5">
-                        <span class="text-brand-500 font-bold block mb-1"><i class="fa-solid fa-microchip"></i> العتاد عالي الكفاءة:</span>
-                        <p class="text-gray-400">بناء وتخصيص أنظمة الـ PC فائقة القوة. أعتمد عتاد AMD Radeon RX 9060 XT 16GB وشاشات 360Hz QD-OLED للأداء الأقصى.</p>
-                    </div>
-                    <div class="bg-white/5 p-3 rounded-xl border border-white/5">
-                        <span class="text-accent-500 font-bold block mb-1"><i class="fa-solid fa-dumbbell"></i> انضباط كمال الأجسام:</span>
-                        <p class="text-gray-400">التزام يومي صارم بنمط الحياة الرياضي والصحي، مع تتبع السعرات بدقة والتركيز على المغذيات ومكملات الـ Whey.</p>
-                    </div>
-                    <div class="bg-white/5 p-3 rounded-xl border border-white/5">
-                        <span class="text-purple-500 font-bold block mb-1"><i class="fa-solid fa-plane-departure"></i> ألعاب الرعب وMEXT:</span>
-                        <p class="text-gray-400">تحليل حبكات الألعاب العميقة (Resident Evil / Silent Hill)، بالتوازي مع الإعداد لمنحة ماجستير MEXT في اليابان.</p>
-                    </div>
+                <div class="glass-card p-4 rounded-xl flex flex-col justify-between">
+                    <h4 class="font-bold text-white text-xs sm:text-sm">Artificial Intelligence Club Membership</h4>
+                    <p class="text-xs text-gray-400 mt-1"><span class="lang-ar">جامعة الملك فيصل.</span><span class="lang-en">King Faisal University.</span></p>
                 </div>
+                
             </div>
         </div>
 
     </main>
 
-    <!-- شريط الاتصال البديل السريع لتسهيل وصول الشركات والزوار -->
-    <section id="fast-contact" class="max-w-4xl mx-auto px-4 pb-20 no-print">
-        <div class="glass-card p-6 rounded-2xl border border-white/5 text-center space-y-4">
-            <h3 class="text-xl font-bold bg-gradient-to-r from-brand-500 to-accent-500 bg-clip-text text-transparent inline-block">
-                <span class="lang-ar">قنوات التواصل الفوري والمباشر</span>
-                <span class="lang-en">Instant Contact Channels</span>
-            </h3>
-            <p class="text-xs sm:text-sm text-gray-400">
-                <span class="lang-ar">يمكنك اختصار الوقت وإرسال بريد إلكتروني مباشر مخصص لشؤون التدريب والتعاون التقني.</span>
-                <span class="lang-en">Feel free to shortcut and drop a direct secure email regarding network administration or technical operations.</span>
-            </p>
-            <div class="inline-flex items-center gap-2 bg-[#05070f] border border-white/10 rounded-xl px-4 py-2 text-sm text-brand-500 font-mono font-bold select-all">
-                <i class="fa-solid fa-envelope"></i> ahmed.busaleh.coop@gmail.com
-            </div>
-        </div>
-    </section>
-
     <!-- التذييل (Footer) -->
-    <footer class="bg-[#03050a] border-t border-white/5 py-6 text-center text-gray-500 text-xs no-print">
-        <p>© 2026 أحمد علي بوصالح (أبو صالح). جميع الحقوق محفوظة لمهندس الشبكات أحمد بوصالح.</p>
+    <footer class="bg-[#03050a] border-t border-white/5 py-4 text-center text-gray-500 text-xs no-print">
+        <p>© 2026 أحمد علي عبد الله بوصالح. جميع الحقوق محفوظة لمهندس الشبكات أحمد بوصالح.</p>
     </footer>
 
     <!-- ملف التفاعلية البرمجي (JavaScript Logic) -->
@@ -491,20 +364,6 @@
             const btn = document.getElementById('tab-' + tabId);
             btn.classList.remove('text-gray-400', 'border-transparent');
             btn.classList.add('text-brand-500', 'border-brand-500', 'bg-brand-500/5');
-        }
-
-        function toggleProject(id) {
-            const box = document.getElementById('box-' + id);
-            const arrow = document.getElementById('arrow-' + id);
-            const isHidden = box.classList.contains('hidden');
-
-            document.querySelectorAll('[id^="box-"]').forEach(b => b.classList.add('hidden'));
-            document.querySelectorAll('[id^="arrow-"]').forEach(a => a.classList.remove('rotate-180'));
-
-            if (isHidden) {
-                box.classList.remove('hidden');
-                arrow.classList.add('rotate-180');
-            }
         }
     </script>
 </body>
